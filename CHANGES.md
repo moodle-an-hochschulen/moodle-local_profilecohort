@@ -4,6 +4,10 @@ moodle-local_profilecohort
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r5
 
 * 2026-11-15 - Bugfix: Format the cohort names before they are shown as options in the rule editing form, so that HTML in a cohort name is not output unescaped.
